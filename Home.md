@@ -28,10 +28,10 @@ Professor: [Moisés Souto](https://github.com/msouto)
 > - [Exemplo 1](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula3.rb)
 > - [Exemplo 2](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula04.rb)
 > - [Exemplo 3](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula05.rb)
->  - [Exemplo 4](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula05b.rb)
- - [Exemplo 5](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula05c.rb)
- - [Exemplo 6](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula06.rb)
- - [Exemplo 7](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula06a.rb)
+> - [Exemplo 4](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula05b.rb)
+> - [Exemplo 5](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula05c.rb)
+> - [Exemplo 6](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula06.rb)
+> - [Exemplo 7](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/aula06a.rb)
 
 ###3. Tratamento de exceções
 > Você pode acessar o conteúdo da aula [clicando aqui.](https://drive.google.com/file/d/0B0qAv6-ccQ56S2RZTmt6UmJJdlE/view?usp=sharing) 
@@ -80,14 +80,17 @@ Professor: [Moisés Souto](https://github.com/msouto)
 
 ###6. Protocolo HTTP
 > Conteúdo da aula:
-	1. [Slide sobre HTTP](https://drive.google.com/file/d/0B0qAv6-ccQ56eUxIQmVDYjlBZzA/view?usp=sharing)
-	2. [Slide sobre HTTP com Socket](https://drive.google.com/file/d/0B0qAv6-ccQ56LUVNSHlycS1vRHc/view?usp=sharing)
-***
+
+> 1. [Slide sobre HTTP](https://drive.google.com/file/d/0B0qAv6-ccQ56eUxIQmVDYjlBZzA/view?usp=sharing).
+
+> 2. [Slide sobre HTTP com Socket](https://drive.google.com/file/d/0B0qAv6-ccQ56LUVNSHlycS1vRHc/view?usp=sharing).
+
+> ***
 > Códigos utilizados na aula: 
 > - [Exemplo 1 - Requisição HTTP](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21.rb)
->  - [Exemplo 2 - HTTP por Socket](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21_http_por_socket.rb)
->  - [Exemplo 3 - Usando a classe URI](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21a.rb)
->  - [Exemplo 4 - Definindo Cabeçalhos](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21b.rb)
+> - [Exemplo 2 - HTTP por Socket](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21_http_por_socket.rb)
+> - [Exemplo 3 - Usando a classe URI](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21a.rb)
+> - [Exemplo 4 - Definindo Cabeçalhos](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/http/aula21b.rb)
 
 ###6. Web services
 > Conteúdo da aula:
@@ -96,6 +99,7 @@ Professor: [Moisés Souto](https://github.com/msouto)
 > Códigos utilizados na aula: 
 > - [Exemplo 1 - Utilizando o Freegeoip](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/web_services/aula_22.rb)
 > - [Exemplo 2 - Utilizando a biblioteca Sinatra](https://github.com/msouto/20152-redes-2v-programacao-redes/blob/master/aulas/web_services/aula23_servico_bookmark_sinatra.rb)
+
 > //Colocar os exemplos na próxima aula
 
 
@@ -104,7 +108,7 @@ Professor: [Moisés Souto](https://github.com/msouto)
 ***
 ####Contributors:
 [Emídio Neto](https://github.com/Zowder)
+
 [Kevin Barros](https://github.com/tayson2525)
 ***
-
 
